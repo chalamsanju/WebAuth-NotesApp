@@ -1,0 +1,14 @@
+# dependencies
+node_modules/
+.env
+
+# build files
+.next/
+out/
+dist/
+build/
+coverage/
+
+# misc
+.DS_Store
+*.log
